@@ -6,66 +6,69 @@
 
 # Hey, I'm Azmi 👋
 
-### AI systems for the messy middle. 🤖
+### AI systems for the messy middle.
 
-I design and ship agentic workflows, RAG systems, and real-time interfaces where model behavior, product UX, and backend reliability have to agree.
+Senior SWE & AI/automation consultant. I build AI agents that do real work — tool calling, MCP integrations, sandboxed execution, evals — where model behavior, product UX, and backend reliability have to agree. Then I run them in production.
 
-[![Available for select product work](https://img.shields.io/badge/Available_for_select_product_work-2026-2563EB?style=flat-square)](mailto:azmimuwahid@gmail.com)
-
-[🌐 Website](https://azmi.web.id) · [🚀 Selected work](https://azmi.web.id/projects) · [👨‍💻 About](https://azmi.web.id/about) · [💼 LinkedIn](https://www.linkedin.com/in/azmimuwahid/) · [✉️ Email](mailto:azmimuwahid@gmail.com)
+[🌐 Website](https://azmi.web.id) · [💼 LinkedIn](https://www.linkedin.com/in/azmimuwahid/) · [🧵 Threads](https://www.threads.com/@azmimuwahid) · [✉️ Email](mailto:azmimuwahid@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 Proof of work
+## 🚀 Shipping
 
-A mix of open-source projects and private product systems:
+- ☁️ **[kilat.host](https://kilat.host)** — Managed hosting: one-click deploys of AI agents, n8n, and PocketBase on Coolify. Flat billing from an IDR wallet topped up via QRIS.
+- 🛍️ **[kilat.store](https://kilat.store)** — Website builder and storefront surface of the Kilat platform.
+- 🎬 **[aiclipper.video](https://aiclipper.video)** — Serverless pipeline turning long-form video into vertical clips: transcription, AI segment selection, automated rendering.
+- 🛂 **[DIYVisa](https://diy-visa-five.vercel.app)** — Privacy-first U.S. B1/B2 visa preparation workspace for Indonesian DIY travelers.
 
-- 📬 **[Rails Mailer Sandbox](https://github.com/azmi2409/rails-mailer-sandbox)** · Public  
-  A Mailtrap-inspired local email inbox for Rails, packaged as a Ruby gem with persistent MIME storage, safe previews, search, and attachments.
+## 🤝 Open source
 
-- 🎨 **[Jamboard](https://github.com/azmi2409/jamboard)** · Public  
-  A collaborative AI-powered whiteboard built with React, TypeScript, Canvas, and Yjs for real-time multi-user editing.
+I fix things upstream when I can — 59 of 70 authored PRs merged:
 
-- 🎙️ **Codexia Live** · Private repository  
-  A real-time technical interview coach combining voice, live code analysis, stress signals, progressive hints, and inspectable AI interventions.
+- **rails/rails** · **heartcombo/devise** · **anthropics/claude-agent-sdk-python** · **can1357/oh-my-pi** · **sanger/sequencescape** · **benbalter/count-org-loc** · **benbalter/gman** · **phonology024/make-localllm-easier**
 
-- 🛏️ **The Beddo AI-CRM** · Private repository  
-  An agentic CRM inbox that extracts lead information while exposing tool calls and activity telemetry for human oversight.
+[→ All my pull requests](https://github.com/pulls?q=is%3Apr+author%3Aazmi2409)
 
-- 🎬 **AIClipper.video** · Private repository  
-  A serverless pipeline that turns long-form videos into vertical clips using transcription, AI-assisted segment selection, and automated media processing.
+## 🧪 Side projects
+
+A few things I maintain myself:
+
+- 📬 **[rails-mailer-sandbox](https://github.com/azmi2409/rails-mailer-sandbox)** — Development email sandbox for Rails: persistent .eml storage and a Mailtrap-inspired web UI.
+- 🤖 **[rails-ai-gateway](https://github.com/azmi2409/rails-ai-gateway)** — Mountable Rails AI gateway with ActiveRecord, streaming, fallbacks, and an admin UI.
+- 🎨 **[jamboard](https://github.com/azmi2409/jamboard)** — Collaborative infinite canvas: TypeScript, HTML5 Canvas, real-time multiplayer via Yjs, inline AI asset generation.
 
 ## 🧠 How I think about AI products
 
 ```text
-📡 Signal → 📚 Context → 🧭 Policy → 🔧 Tool call → 💬 Feedback → 📈 Outcome
+📡 Signal → 📚 Context → 🧭 Policy → 🔌 Tools/MCP → 📦 Sandbox → 💬 Feedback → 📈 Eval
 ```
 
+- **🔌 Tools & MCP** — tool calling and MCP integrations with schemas that don't surprise
+- **📦 Sandbox** — code execution with guardrails, not vibes
 - **📚 Context** — RAG, memory, retrieval, and traceable sources
 - **🧭 Policy** — route, reason, ask, answer, call a tool, or wait
-- **🔎 Observation** — traces, evaluations, review states, latency, and cost controls
+- **🔎 Observation** — traces, evals, review states, latency, and cost controls
 
-The useful part is not an impressive internal chain of thought. It is a reliable result that people can understand, inspect, and act on.
+The useful part is not an impressive internal chain of thought. It is an agent whose every action is inspectable, bounded, and evaluated.
 
 ## 🛠️ Working stack
 
-**🤖 AI systems**  
-Agentic workflows · RAG · Tool calling · Vector databases · LLM orchestration
+**🤖 AI systems**
+Agentic workflows · Tool calling · MCP · Sandboxed execution · Evals · RAG · Vector databases · LLM orchestration
 
-**💻 Product engineering**  
-TypeScript · React · Next.js · SvelteKit · Ruby on Rails · Node.js
+**💻 Product engineering**
+TypeScript · React · Next.js · SvelteKit · Astro · Ruby on Rails · Node.js
 
-**☁️ Data and infrastructure**  
-PostgreSQL · Redis · AWS · Google Cloud · Terraform · Docker
+**☁️ Data and infrastructure**
+PostgreSQL · Redis · Docker · Terraform · AWS · Alibaba Cloud · Google Cloud
 
-## 🎯 What I care about
+## 📊 Activity
 
-- 🔍 AI behavior that remains inspectable in production
-- 🔗 Full-stack systems where UX and backend reliability reinforce each other
-- 🛡️ Queues, retries, latency budgets, evaluation loops, and human review
-- 📐 Clear technical tradeoffs tied to real product outcomes
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=azmi2409&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&text_color=9CA3AF&icon_color=2563EB" alt="Azmi's GitHub stats" />
+</div>
 
 ---
 
@@ -73,7 +76,7 @@ PostgreSQL · Redis · AWS · Google Cloud · Terraform · Docker
 
 ### Let's build something intelligent. 🚀
 
-📍 Jakarta, Indonesia 🇮🇩 · Working globally
+📍 Bekasi, Indonesia 🇮🇩 · Working globally
 
 [Start a conversation](mailto:azmimuwahid@gmail.com) · [azmi.web.id](https://azmi.web.id)
 
